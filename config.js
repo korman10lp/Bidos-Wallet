@@ -4,4 +4,5 @@ window.FIREBASE_CONFIG = {
   authDomain: "bidos-bc416.firebaseapp.com",
   projectId: "bidos-bc416",
   appId: "1:520742752240:web:294f47d65f686c3193d735"
+  
 };
